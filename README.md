@@ -32,4 +32,4 @@ Alle Farben stehen in `themes/ha-clean-theme.yaml` unter `modes`, einmal für he
 
 Bubble Card, Navbar Card, [REWE-Lieferung](https://github.com/Sierra0098/rewe-lieferung-card) und [Bambuddy-Drucker](https://github.com/Sierra0098/bambuddy-printer-card).
 
-Der schlichte Kopf mit großem Titel in Bubble-Popups braucht [card-mod](https://github.com/thomasloven/lovelace-card-mod). Ohne card-mod funktioniert das Theme auch, die Popups behalten dann ihren normalen Kopf.
+Der schlichte Kopf mit großem Titel in Bubble-Popups und die runde Navbar brauchen [card-mod](https://github.com/thomasloven/lovelace-card-mod). Ohne card-mod funktioniert das Theme auch, beides sieht dann aus wie im Original.

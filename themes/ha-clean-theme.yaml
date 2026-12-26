@@ -106,20 +106,11 @@ HA Clean:
   bubble-pop-up-background-color: var(--primary-background-color)
   bubble-select-list-background-color: var(--card-background-color)
 
-  # Navbar Card
-  navbar-background-color: var(--card-background-color)
-  navbar-primary-color: var(--primary-color)
-  navbar-border-radius: 38px
-  navbar-backdrop-filter: none
-  navbar-box-shadow: 0 8px 26px var(--clean-shadow-strong-color)
-  navbar-box-shadow-desktop: var(--navbar-box-shadow)
-  navbar-box-shadow-mobile-floating: var(--navbar-box-shadow)
-
   # REWE-Lieferung und Bambuddy-Drucker
   rewe-tile-background: var(--card-background-color)
   drucker-tile-background: var(--card-background-color)
 
-  # Braucht card-mod (oder UIX): große Titel und schlichter Kopf in Bubble-Popups
+  # Braucht card-mod (oder UIX): schlichter Kopf in Bubble-Popups, runde Navbar
   card-mod-theme: HA Clean
   uix-theme: HA Clean
   card-mod-card: |
@@ -152,6 +143,12 @@ HA Clean:
       background: var(--card-background-color) !important;
       box-shadow: var(--ha-card-box-shadow) !important;
       border: none !important;
+    }
+    /* Navbar Card setzt ihre Variablen selbst, deshalb hier statt oben */
+    .navbar-card {
+      --navbar-border-radius: 38px;
+      --navbar-box-shadow-desktop: 0 8px 26px var(--clean-shadow-strong-color);
+      --navbar-box-shadow-mobile-floating: 0 8px 26px var(--clean-shadow-strong-color);
     }
 
   modes:
