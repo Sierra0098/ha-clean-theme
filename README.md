@@ -1,6 +1,26 @@
 # HA Clean
 
-Ein ruhiges Theme für Home Assistant: helle Fläche, weiße Kacheln, runde Ecken, weiche Schatten. Mit hellem und dunklem Modus.
+Ein ruhiges Theme für Home Assistant: Kacheln ohne Rand, runde Ecken, weiche Schatten und eine Akzentfarbe. Hell und dunkel, auch für Seitenleiste, Dialoge und Eingabefelder.
+
+![Dashboard im hellen Modus](images/desktop-hell.webp)
+
+![Dashboard im dunklen Modus](images/desktop-dunkel.webp)
+
+## Auf dem Handy
+
+Von links: Dashboard mit Navbar Card, Popup mit Bubble Card, Dialog eines Thermostats.
+
+![HA Clean auf dem Handy im hellen Modus](images/handy-hell.webp)
+
+![HA Clean auf dem Handy im dunklen Modus](images/handy-dunkel.webp)
+
+## Vergleich mit dem Standard-Theme
+
+| Standard | HA Clean |
+| --- | --- |
+| ![Dashboard mit dem Standard-Theme](images/vergleich-standard.webp) | ![Dashboard mit HA Clean](images/desktop-hell.webp) |
+
+Die Bilder zeigen ein Testsystem mit Beispieldaten.
 
 ## Installation
 
@@ -30,6 +50,6 @@ Alle Farben stehen in `themes/ha-clean-theme.yaml` unter `modes`, einmal für he
 
 ## Zusätzlich abgestimmt
 
-Bubble Card, Navbar Card, [REWE-Lieferung](https://github.com/Sierra0098/rewe-lieferung-card) und [Bambuddy-Drucker](https://github.com/Sierra0098/bambuddy-printer-card).
+[Bubble Card](https://github.com/Clooos/Bubble-Card), [Navbar Card](https://github.com/joseluis9595/lovelace-navbar-card), [REWE-Lieferung](https://github.com/Sierra0098/rewe-lieferung-card) und [Bambuddy-Drucker](https://github.com/Sierra0098/bambuddy-printer-card).
 
 Der schlichte Kopf mit großem Titel in Bubble-Popups und die runde Navbar brauchen [card-mod](https://github.com/thomasloven/lovelace-card-mod). Ohne card-mod funktioniert das Theme auch, beides sieht dann aus wie im Original.
