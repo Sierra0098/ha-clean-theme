@@ -12,34 +12,18 @@ HA Clean:
   ha-border-radius-3xl: 32px
 
   # Kacheln: Fläche und weicher Schatten, kein Rand
-  ha-card-background: var(--card-background-color)
   ha-card-border-width: 0px
-  ha-card-border-color: transparent
-  ha-card-border: none
   ha-card-box-shadow: 0 2px 8px var(--clean-shadow-color)
-  ha-card-backdrop-filter: none
 
   # Schrift: die des Geräts
   ha-font-family-body: "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
-  ha-font-family-heading: var(--ha-font-family-body)
-  ha-font-family-longform: var(--ha-font-family-body)
-  ha-card-header-font-family: var(--ha-font-family-body)
-  mdc-typography-font-family: var(--ha-font-family-body)
-  ha-font-size-s: 12px
-  ha-font-size-m: 14px
   ha-font-size-l: 15px
-  ha-font-size-xl: 20px
-  ha-heading-card-title-font-size: var(--ha-font-size-l)
   ha-heading-card-title-font-weight: 500
 
   # Grundflächen
-  lovelace-background: var(--primary-background-color)
   clear-background-color: var(--primary-background-color)
-  code-editor-background-color: var(--card-background-color)
-  dark-primary-color: var(--primary-color)
   accent-color: var(--primary-color)
   info-color: var(--primary-color)
-  paper-item-icon-color: var(--primary-text-color)
   state-icon-color: var(--primary-text-color)
   disabled-color: var(--disabled-text-color)
 
@@ -47,34 +31,19 @@ HA Clean:
   app-header-background-color: var(--primary-background-color)
   app-header-text-color: var(--primary-text-color)
   app-header-border-bottom: none
-  app-header-backdrop-filter: none
   app-header-edit-background-color: var(--primary-background-color)
   app-header-edit-text-color: var(--primary-text-color)
-  app-theme-color: var(--primary-background-color)
-  sidebar-background-color: var(--card-background-color)
-  sidebar-border-color: transparent
   sidebar-text-color: var(--secondary-text-color)
   sidebar-icon-color: var(--secondary-text-color)
-  sidebar-selected-text-color: var(--primary-color)
-  sidebar-selected-icon-color: var(--primary-color)
 
   # Dialoge und Menüs
   ha-dialog-surface-background: var(--primary-background-color)
-  ha-dialog-surface-backdrop-filter: none
   ha-dialog-scrim-backdrop-filter: none
-  ha-bottom-sheet-surface-background: var(--primary-background-color)
-  ha-bottom-sheet-surface-backdrop-filter: none
-  ha-bottom-sheet-scrim-backdrop-filter: none
-  ha-bottom-sheet-scrim-color: var(--mdc-dialog-scrim-color)
-  mdc-theme-surface: var(--card-background-color)
-  md-menu-container-color: var(--card-background-color)
   wa-color-surface-raised: var(--card-background-color)
 
   # Eingabefelder
   ha-color-form-background: var(--clean-fill-color)
   ha-color-form-background-hover: var(--clean-fill-color)
-  mdc-text-field-fill-color: var(--clean-fill-color)
-  mdc-select-fill-color: var(--clean-fill-color)
   input-fill-color: var(--clean-fill-color)
   input-ink-color: var(--primary-text-color)
   input-label-ink-color: var(--secondary-text-color)
@@ -85,30 +54,18 @@ HA Clean:
   # Schalter und Regler
   ha-switch-checked-background-color: color-mix(in srgb, var(--primary-color) 32%, transparent)
   ha-switch-checked-thumb-background-color: var(--primary-color)
-  switch-checked-button-color: var(--primary-color)
-  switch-checked-track-color: var(--primary-color)
   slider-track-color: var(--clean-fill-color)
-  paper-slider-knob-color: var(--primary-color)
-  paper-slider-active-color: var(--primary-color)
   control-button-icon-color: var(--primary-text-color)
 
   # Bubble Card
   bubble-border-radius: 20px
-  bubble-border: none
   bubble-box-shadow: var(--ha-card-box-shadow)
   bubble-main-background-color: var(--card-background-color)
   bubble-secondary-background-color: var(--clean-fill-color)
   bubble-accent-color: var(--primary-color)
-  bubble-icon-background-color: var(--clean-fill-color)
-  bubble-sub-button-background-color: var(--clean-fill-color)
   bubble-pop-up-border-radius: 28px
   bubble-pop-up-main-background-color: var(--primary-background-color)
-  bubble-pop-up-background-color: var(--primary-background-color)
-  bubble-select-list-background-color: var(--card-background-color)
-
-  # REWE-Lieferung und Bambuddy-Drucker
-  rewe-tile-background: var(--card-background-color)
-  drucker-tile-background: var(--card-background-color)
+  bubble-backdrop-background-color: var(--mdc-dialog-scrim-color)
 
   # Braucht card-mod (oder UIX): schlichter Kopf in Bubble-Popups, runde Navbar
   card-mod-theme: HA Clean
@@ -120,15 +77,12 @@ HA Clean:
     }
     .bubble-pop-up-background {
       background: var(--primary-background-color) !important;
-      backdrop-filter: none !important;
-      -webkit-backdrop-filter: none !important;
     }
     .bubble-header .bubble-button-card-container,
     .bubble-header .bubble-button-card,
     .bubble-header .bubble-button-background {
       background: none !important;
       box-shadow: none !important;
-      border: none !important;
     }
     .bubble-header .bubble-main-icon-container {
       display: none !important;
@@ -142,7 +96,6 @@ HA Clean:
     .bubble-header-action-button {
       background: var(--card-background-color) !important;
       box-shadow: var(--ha-card-box-shadow) !important;
-      border: none !important;
     }
     /* Navbar Card setzt ihre Variablen selbst, deshalb hier statt oben */
     .navbar-card {
@@ -161,12 +114,10 @@ HA Clean:
       primary-text-color: "rgba(19, 21, 54, 0.98)"
       secondary-text-color: "rgba(19, 21, 54, 0.8)"
       disabled-text-color: "rgba(19, 21, 54, 0.45)"
-      text-primary-color: "#ffffff"
       state-inactive-color: "rgba(19, 21, 54, 0.8)"
       divider-color: "rgba(19, 21, 54, 0.1)"
       scrollbar-thumb-color: "rgba(19, 21, 54, 0.25)"
       mdc-dialog-scrim-color: "rgba(10, 12, 24, 0.36)"
-      bubble-backdrop-background-color: "rgba(10, 12, 24, 0.36)"
       clean-fill-color: "rgba(19, 21, 54, 0.07)"
       clean-shadow-color: "rgba(58, 48, 96, 0.06)"
       clean-shadow-strong-color: "rgba(42, 35, 80, 0.15)"
@@ -179,12 +130,10 @@ HA Clean:
       primary-text-color: "rgba(234, 235, 238, 0.98)"
       secondary-text-color: "rgba(234, 235, 238, 0.8)"
       disabled-text-color: "rgba(234, 235, 238, 0.45)"
-      text-primary-color: "#ffffff"
       state-inactive-color: "rgba(234, 235, 238, 0.8)"
       divider-color: "rgba(234, 235, 238, 0.12)"
       scrollbar-thumb-color: "rgba(234, 235, 238, 0.25)"
       mdc-dialog-scrim-color: "rgba(0, 0, 0, 0.58)"
-      bubble-backdrop-background-color: "rgba(0, 0, 0, 0.58)"
       clean-fill-color: "rgba(234, 235, 238, 0.1)"
       clean-shadow-color: "rgba(0, 0, 0, 0.12)"
       clean-shadow-strong-color: "rgba(0, 0, 0, 0.3)"
