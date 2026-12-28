@@ -14,6 +14,10 @@ HA Clean:
   # Kacheln: Fläche und weicher Schatten, kein Rand
   ha-card-border-width: 0px
   ha-card-box-shadow: 0 2px 8px var(--clean-shadow-color)
+  # HA braucht diese drei nicht, aber Karten wie mass-player-card und Mushroom lesen sie
+  ha-card-background: var(--card-background-color)
+  ha-card-border-color: transparent
+  ha-card-backdrop-filter: none
 
   # Schrift: die des Geräts
   ha-font-family-body: "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
